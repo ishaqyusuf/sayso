@@ -153,12 +153,16 @@ struct HUDView: View {
 private struct LevelBars: View {
     let level: Float
     private let weights: [Float] = [0.5, 0.8, 1.0, 0.8, 0.5]
+    /// Matches the app icon's coral bars (#FF9466 → #FF3D5A).
+    static let coral = LinearGradient(
+        colors: [Color(red: 1, green: 0.58, blue: 0.40), Color(red: 1, green: 0.24, blue: 0.35)],
+        startPoint: .top, endPoint: .bottom)
 
     var body: some View {
         HStack(spacing: 3) {
             ForEach(weights.indices, id: \.self) { i in
                 Capsule()
-                    .fill(Color.red)
+                    .fill(Self.coral)
                     .frame(width: 3, height: CGFloat(4 + 18 * min(1, level * weights[i])))
             }
         }

@@ -15,6 +15,7 @@ Technologies, versions and tooling used by Sayso, with why each was chosen.
 | Project gen | XcodeGen | `project.yml`; bundle prefix `app.sayso`, ID `app.sayso.mac` |
 | IDE | Xcode 27.2 | Sign in with Apple ID for a stable signing identity |
 | App type | `LSUIElement` agent app | No Dock icon; category Productivity |
+| Icons | `Assets.xcassets`: `AppIcon` PNG set + `MenuBar*` template SVGs | Generated from `design/icon/` (`build.sh`, headless Chrome); ADR 0006 |
 | Audio | AVAudioEngine | 16 kHz mono Float32 |
 | Speech engine | whisper.cpp via `Vendor/whisper.xcframework` | Metal (Core ML optional); MIT |
 | Default model | `ggml-large-v3-turbo-q5_0.bin` (~550 MB) | `ggml-base.bin` fallback; ggml `.bin`, not Python `.pt` |

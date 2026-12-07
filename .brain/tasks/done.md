@@ -8,4 +8,5 @@ Pointer-only ledger of completed tasks. Each entry links to its dedicated task f
 
 ## Entries
 
-_No completed tasks yet._
+### [Brand: App icon and menu-bar glyphs](2026-12-07-brand-app-and-menu-bar-icon.md)
+- Status: Done (2026-12-07)

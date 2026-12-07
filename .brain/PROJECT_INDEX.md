@@ -39,6 +39,7 @@ Flat index of every Brain document and key source file, so an agent can jump str
 - `decisions/0003-live-typing-via-localagreement-2.md`
 - `decisions/0004-distribute-outside-mac-app-store.md`
 - `decisions/0005-chrome-extension-via-native-messaging.md`
+- `decisions/0006-app-and-menu-bar-icon-caret-wave.md`
 
 ## Data / API
 - `database/schema.md`, `database/relationships.md`, `database/migrations.md` — local history store only; no server DB

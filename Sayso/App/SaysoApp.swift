@@ -36,11 +36,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 private struct MenuBarIcon: View {
     @ObservedObject var controller: AppController
 
+    /// Template glyphs from Assets.xcassets (design/icon, "Caret Wave"):
+    /// waveform + caret when idle, filled tile while listening, bars collapse to dots while processing.
     var body: some View {
         switch controller.state {
-        case .listening: Image(systemName: "waveform.circle.fill")
-        case .loadingModel, .finishing: Image(systemName: "ellipsis.circle")
-        case .idle: Image(systemName: "waveform")
+        case .listening: Image("MenuBarListening").accessibilityLabel("Sayso, listening")
+        case .loadingModel, .finishing: Image("MenuBarProcessing").accessibilityLabel("Sayso, processing")
+        case .idle: Image("MenuBarIdle").accessibilityLabel("Sayso")
         }
     }
 }
