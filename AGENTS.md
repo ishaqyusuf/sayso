@@ -29,5 +29,5 @@ Final responses must include the Brain files updated, or `No Brain documentation
 - Sayso is a free, local-first macOS dictation app (Swift/SwiftUI, XcodeGen, whisper.cpp). Privacy rule: audio and transcripts never leave the device.
 - Shared interfaces live in `Sayso/Shared/Contracts.swift`; change them only in coordination and update `.brain/api/contracts.md`.
 - Stay within your module (`Sayso/Engine`, `Sayso/System`, `Sayso/Audio`, `Sayso/App`); other agents may be editing neighbouring folders at the same time.
-- This folder is not a git repository: do not `git init`, commit or create worktrees unless the owner asks.
+- Git repo on `main` (local only, no remote yet). Commit your own completed work locally; do not push or create worktrees unless the owner asks.
 - `docs/PLAN.md` is the original build plan and stays in place.

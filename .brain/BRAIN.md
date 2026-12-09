@@ -15,7 +15,7 @@ Sayso is a free, local-first voice dictation app. Double-tap ⌘ anywhere on the
 - Phase: M1 "Personal MVP" in progress (see `tasks/in-progress.md`).
 - Platform: macOS 14+, Apple Silicon target (developed on M1 Max, macOS 26.6, Xcode 27.2).
 - Build: XcodeGen (`project.yml`) → targets `Sayso` (app) and `sayso-cli` (headless engine harness).
-- Not a git repository yet. `docs/PLAN.md` is the original build plan (kept in place; Brain supersedes it as living docs).
+- Local git repo on `main` (no remote yet). `docs/PLAN.md` is the original build plan (kept in place; Brain supersedes it as living docs).
 
 ## Map
 | Area | Files |

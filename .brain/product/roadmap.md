@@ -69,7 +69,7 @@ Milestones M0–M5 with scope and exit criteria. Source: `docs/PLAN.md` §4. Tas
 ## Open Decisions (from PLAN §6)
 - Stop gesture: double-tap ⌘ again vs a single ⌘ tap (default currently: double-tap again; configurable later).
 - Languages dictated (sets default model/language).
-- GitHub repo timing (folder is not a git repo yet).
+- GitHub remote timing (local git repo exists since 2026-12-07; no remote yet).
 
 ## Risks
 See `system/architecture.md` (Risks section): accidental triggers, clipboard clobbering, secure input fields, first-run model size, memory, language auto-detect on short clips.

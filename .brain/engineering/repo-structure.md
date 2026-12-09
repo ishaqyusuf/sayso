@@ -39,7 +39,7 @@ sayso/
 - A module never imports another module's concrete types; use `Contracts.swift` protocols.
 - `sayso-cli` compiles `Sayso/Engine` + `Sayso/Shared` directly: keep Engine free of AppKit/SwiftUI/UI dependencies.
 - Models are not stored in the repo; they live in the app-support models folder.
-- Not a git repo yet; do not add one without the owner's go-ahead.
+- Local git repo on `main` since 2026-12-07; no remote yet.
 
 ## Future Folders
 - `website/` — Next.js download site (M3). If created, follow these web conventions: `components/modals/...`, `components/sheets/global-sheets.tsx`, `components/sheets/global-sheets-provider.tsx`, `components/sheets/...`, `components/tables/core`, `components/tables/<domain>/...`, `components/forms/...`, `components/onboarding/...`, `components/sidebar.tsx`, `components/sign-out.tsx`, `app/[...slug]/page.tsx`, `(sidebar)/layout.tsx`, `(sidebar)/error.tsx` (only the parts a marketing site needs apply).

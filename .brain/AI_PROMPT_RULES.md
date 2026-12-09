@@ -14,7 +14,7 @@ Hard rules every agent must follow when working in this repository. Short and no
 - Respect module ownership (`Sayso/Engine`, `Sayso/System`, `Sayso/Audio`, `Sayso/App`). Do not edit another module's files without agreement.
 - Audio-thread code must not allocate, lock or call into Swift concurrency; hand samples off to a queue.
 - Keep stable code signing for local builds (ad-hoc signing loses the Accessibility grant on every rebuild).
-- The folder is not a git repo yet; do not `git init`, commit or create worktrees unless the owner asks.
+- Local git repo on `main`; commit your own completed work, never push or create worktrees unless the owner asks.
 
 ## Non-Negotiable Architecture Rules
 These come from the owner's standard architecture and apply to any **Next.js/React web code** in this project (the future download website, M3). They do not apply to the native Swift app.
