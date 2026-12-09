@@ -41,9 +41,6 @@ Pointer-only ledger of tasks not started (M2–M5). Each entry links to its dedi
 ### [M3: Privacy statement (no audio leaves the device, no analytics by default)](2026-12-07-m3-privacy-statement.md)
 - Status: Backlog
 
-### [M3: Website (landing, download, setup guide, FAQ, changelog)](2026-12-07-m3-website-landing-download.md)
-- Status: Backlog
-
 ### [M4: Voice commands (new line, new paragraph, period, delete that)](2026-12-07-m4-voice-commands.md)
 - Status: Backlog
 

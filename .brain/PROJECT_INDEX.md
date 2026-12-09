@@ -32,6 +32,7 @@ Flat index of every Brain document and key source file, so an agent can jump str
 - `features/live-typing.md` — LocalAgreement live typing
 - `features/double-tap-trigger.md` — ⌘ double-tap gesture and conflicts
 - `features/text-insertion.md` — typing vs paste, secure fields, fallbacks
+- `features/website.md` — public landing page (sayso-mac.vercel.app)
 
 ## Decisions (ADRs)
 - `decisions/0001-native-swift-over-electron-tauri.md`
@@ -40,6 +41,7 @@ Flat index of every Brain document and key source file, so an agent can jump str
 - `decisions/0004-distribute-outside-mac-app-store.md`
 - `decisions/0005-chrome-extension-via-native-messaging.md`
 - `decisions/0006-app-and-menu-bar-icon-caret-wave.md`
+- `decisions/0007-website-tanstack-start-static-on-vercel.md`
 
 ## Data / API
 - `database/schema.md`, `database/relationships.md`, `database/migrations.md` — local history store only; no server DB

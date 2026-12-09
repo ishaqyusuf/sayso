@@ -26,3 +26,5 @@ Pointer-only ledger of tasks currently in progress. Each entry links to its dedi
 ### [M1: Hard-coded model path and language (auto or fixed)](2026-12-07-m1-hardcoded-model-path-and-language.md)
 - Status: In Progress
 
+### [M3: Website (landing, download, setup guide, FAQ, changelog)](2026-12-07-m3-website-landing-download.md)
+- Status: In Progress

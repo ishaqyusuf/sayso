@@ -24,7 +24,7 @@ Sayso is a free, local-first voice dictation app. Double-tap ⌘ anywhere on the
 | System | `system/overview.md`, `system/architecture.md`, `system/tech-stack.md`, `system/reference-projects.md` |
 | Engineering | `engineering/coding-standards.md`, `engineering/repo-structure.md`, `engineering/ai-rules.md` |
 | Features | `features/*.md` |
-| Decisions (ADRs) | `decisions/0001…0006-*.md` |
+| Decisions (ADRs) | `decisions/0001…0007-*.md` |
 | Data / API | `database/*.md`, `api/*.md` (no server yet; local-only notes) |
 | Tasks | `tasks/` ledgers + dedicated `YYYY-MM-DD-<slug>.md` files |
 | Bugs | `bugs/README.md` |

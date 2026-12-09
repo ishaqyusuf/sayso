@@ -42,6 +42,6 @@ sayso/
 - Local git repo on `main` since 2026-12-07; no remote yet.
 
 ## Future Folders
-- `website/` — Next.js download site (M3). If created, follow these web conventions: `components/modals/...`, `components/sheets/global-sheets.tsx`, `components/sheets/global-sheets-provider.tsx`, `components/sheets/...`, `components/tables/core`, `components/tables/<domain>/...`, `components/forms/...`, `components/onboarding/...`, `components/sidebar.tsx`, `components/sign-out.tsx`, `app/[...slug]/page.tsx`, `(sidebar)/layout.tsx`, `(sidebar)/error.tsx` (only the parts a marketing site needs apply).
+- `website/` — public landing site (M3): standalone TanStack Start app prerendered to static HTML, deployed by Vercel from `main` (Root Directory `website`). `src/routes/` (root head + index), `src/components/landing/` (one file per section), `src/lib/` (site content, demo engine, repo types), `src/hooks/`, `scripts/repo-snapshot.ts` (build-time GitHub stats), `public/` (icons, OG image). See ADR 0007 and `features/website.md`.
 - `extension/` — Chrome MV3 extension (M5b).
 - `windows/` — Windows shell (M5).

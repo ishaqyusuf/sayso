@@ -32,6 +32,6 @@ Technologies, versions and tooling used by Sayso, with why each was chosen.
 - Optional future: Apple `SpeechAnalyzer` (macOS 26) as an alternative low-latency live engine.
 
 ## Later Components
-- Website (M3): Next.js assumed per owner standards (see `AI_PROMPT_RULES.md`); not started.
+- Website (M3): TanStack Start (static prerender) + React 19, Vite 8, Tailwind v4, bun, TypeScript in `website/`; hosted on Vercel at https://sayso-mac.vercel.app (ADR 0007; chosen at the owner's request over the earlier Next.js assumption).
 - Chrome extension (M5b): Manifest V3 + Native Messaging host binary shipped with the app.
 - Windows (M5): C#/WinUI or Rust shell, WASAPI, `SendInput`, whisper.cpp (CPU/CUDA/Vulkan), MSIX or Inno Setup.
