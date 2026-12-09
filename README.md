@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <!-- WEBSITE_URL -->
+  <a href="https://sayso-mac.vercel.app"><b>Website</b></a> ·
   <a href="#install-from-source">Install</a> ·
   <a href="#how-it-feels">How it feels</a> ·
   <a href="#privacy">Privacy</a> ·
